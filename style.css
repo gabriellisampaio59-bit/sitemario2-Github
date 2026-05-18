@@ -1,0 +1,227 @@
+/* Reset básico */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Layout flex no body */
+body {
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    
+}
+
+/* Caixa 1 */
+.caixa-1 {
+  width: 40%;
+  flex-shrink: 0;
+}
+
+/* Logo */
+.logo {
+  width: 350px;
+  display: block;
+  margin-bottom: 15px;
+
+}
+
+/* Texto dentro da caixa-1 */
+.caixa-1 p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Botão */
+button {
+  background-color: #c51111;
+  color: white;
+  width: 200px;
+  height: 50px;
+  border: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 10px; 
+  border-radius: 3px;
+}
+
+/* Caixa 2 */
+.caixa-2 {
+    margin-bottom: 15px;
+    width: 30%;
+    flex-shrink: 0;
+
+}
+
+/* Imagem Mario e Luigi */
+.marioluidi {
+  width: 400px;
+  gap: 70px;
+}
+
+.caixa-principal { 
+    align-items: center;
+    padding: 100px;
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+}
+
+
+.video {
+
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+object-fit: cover;
+z-index: -1;
+
+}
+
+video {
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+
+.mascara { 
+    background: linear-gradient(109deg,rgba(10, 12, 16, 0.99) 
+    15%,rgba(10, 12, 16, 0.7) 
+    50%,rgba(10, 12, 16, 0.99) 85%);
+    width:100%;
+    height: 100%; 
+    position: fixed;
+    top: 0;
+
+}
+
+p {
+    color:white;
+    font-size: 20px; 
+    margin-top: 30px;
+}
+
+.cabecalho {
+    display: flex; 
+    align-items: center;
+    gap: 30px; 
+    padding: 20px;
+}
+
+.cabecalho img {
+width: 90px;
+
+}
+
+.cabecalho a { 
+    color: white; 
+    font-size: 24px; 
+    cursor: pointer;
+}
+
+.cabecalho a:hover {
+    color: #c51111;
+    transform: 0.5s ease-in-out;
+
+}
+
+.imagem-whatsapp {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+}
+
+.whatsapp img{
+
+width: 60px;     /* precisa ter largura definida */
+
+}
+
+.whatsapp {
+    cursor: pointer;
+}
+
+.mascara-para-formulario { 
+    background: linear-gradient(109deg,rgba(10, 12, 16, 0.99) 
+    15%,rgba(10, 12, 16, 0.7) 
+    50%,rgba(10, 12, 16, 0.99) 85%);
+    width:100%;
+    height: 100%; 
+    position: fixed;
+    top: 0;
+
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1140px) {
+    .caixa-principal {
+  display: flex;
+  justify-content: flex-start;
+}
+}
+
+@media screen and (max-width: 1024px) {
+  .caixa-principal { 
+    display: block }}
+    
+@media screen and (max-width: 1024px) {
+  .caixa-principal p { 
+    text-align: center;
+}}
+
+@media screen and (max-width: 1024px) {
+  .caixa-1 { width: 80%;      /* ou qualquer valor */
+  margin: 0 auto;  /* ISSO centraliza a div */
+  text-align: center;
+height: 5px;
+}
+}
+
+@media screen and (max-width: 1024px) {
+  .logo {
+    display: none;
+
+}}
+@media screen and (max-width:1024px) {
+    .marioluidi {
+        display: block;
+        margin: 480px auto 0 auto;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .caixa-2 { 
+        margin-left: auto;
+        margin-right: auto; /* ISSO centraliza */
+        display: flex;
+        justify-content: center;
+    }
+}
+@media screen and (max-width: 1024px) {
+.cabecalho {
+    display: flex; 
+    align-items: center;
+    gap: 20px; 
+    padding: 15px;}}
+
+@media screen and (max-width: 1024px) and (orientation: landscape) {
+    .caixa-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media (max-width: 1000px) {
+    p {
+        display: none;
+    }}
